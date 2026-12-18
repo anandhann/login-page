@@ -1,0 +1,523 @@
+/* =====================================================
+   Brocamp Campus · Snowy Christmas Student Portal
+   HTML + CSS only. No JavaScript, no images, no fonts.
+   Palette: Midnight / Frost / Gold / Berry
+   ===================================================== */
+
+:root {
+  --midnight: #0B1D3A;
+  --frost: #EAF4FF;
+  --gold: #E0A526;
+  --berry: #9B1B4B;
+
+  --ink: var(--midnight);
+  --ink-soft: #46597C;
+  --line: #B9CBE3;
+  --field: #F6FAFF;
+  --error: #C8102E;
+
+  --serif: Georgia, "Times New Roman", "Noto Serif", serif;
+  --sans: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: var(--sans);
+  color: var(--ink);
+  background: var(--midnight);
+}
+
+/* ---------- Page + night sky ---------- */
+.page {
+  position: relative;
+  display: flex;
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow-x: clip;
+  background:
+    radial-gradient(1px 1px at 20px 30px, #fff, transparent),
+    radial-gradient(1.5px 1.5px at 90px 80px, #fff, transparent),
+    radial-gradient(1px 1px at 150px 130px, #CFE3FF, transparent),
+    radial-gradient(1.5px 1.5px at 60px 170px, #fff, transparent),
+    radial-gradient(1px 1px at 210px 40px, #CFE3FF, transparent),
+    linear-gradient(180deg, var(--midnight) 0%, #102A52 70%, #17396B 100%);
+  background-size: 230px 210px, 310px 250px, 190px 170px, 270px 230px, 350px 280px, 100% 100%;
+}
+
+/* snowy ground behind everything */
+.page::after {
+  content: "";
+  position: absolute;
+  left: -10%;
+  right: -10%;
+  bottom: -50px;
+  height: 130px;
+  z-index: 0;
+  background: linear-gradient(180deg, #EAF4FF, #BCD3F0);
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+}
+
+/* ---------- Snowfall (CSS animation only) ---------- */
+.snow {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.snow i {
+  position: absolute;
+  left: 0;
+  top: 0;
+  border-radius: 50%;
+  box-shadow: var(--s);
+  animation: fall var(--t) linear infinite, drift var(--w) ease-in-out infinite alternate;
+}
+
+/* second copy sits one screen above so the loop never has a gap */
+.snow i::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: -100vh;
+  width: inherit;
+  height: inherit;
+  border-radius: 50%;
+  box-shadow: var(--s);
+}
+
+.snow i:nth-child(1){--s:45.2vw 56.0vh 0px #fff,92.4vw 46.6vh 0px #fff,50.8vw 58.7vh 0px #fff,18.5vw 51.2vh 0px #fff,63.0vw 79.3vh 0px #fff,9.4vw 30.3vh 0px #fff,9.1vw 81.0vh 0px #fff,69.3vw 4.2vh 0px #fff,98.2vw 96.5vh 0px #fff,65.4vw 61.6vh 0px #fff,15.7vw 1.5vh 0px #fff,52.8vw 6.0vh 0px #fff,19.0vw 24.2vh 0px #fff,3.0vw 46.4vh 0px #fff,44.1vw 84.2vh 0px #fff,51.9vw 64.0vh 0px #fff,50.0vw 66.2vh 0px #fff,45.7vw 27.8vh 0px #fff,99.8vw 99.6vh 0px #fff,84.0vw 70.8vh 0px #fff,31.5vw 23.0vh 0px #fff,28.9vw 7.0vh 0px #fff,76.6vw 40.0vh 0px #fff,84.7vw 38.7vh 0px #fff,95.8vw 84.7vh 0px #fff,0.1vw 21.0vh 0px #fff,91.0vw 47.0vh 0px #fff,98.0vw 39.7vh 0px #fff,7.3vw 62.9vh 0px #fff,77.9vw 27.0vh 0px #fff,8.7vw 33.3vh 0px #fff,96.4vw 75.8vh 0px #fff,11.8vw 24.6vh 0px #fff,10.1vw 6.0vh 0px #fff,79.7vw 17.8vh 0px #fff,55.9vw 44.7vh 0px #fff,19.1vw 73.2vh 0px #fff,13.1vw 64.4vh 0px #fff,11.7vw 42.1vh 0px #fff,21.3vw 27.0vh 0px #fff,97.1vw 80.3vh 0px #fff,30.4vw 88.5vh 0px #fff,21.1vw 39.4vh 0px #fff,85.4vw 64.2vh 0px #fff,10.0vw 98.9vh 0px #fff,21.3vw 25.8vh 0px #fff;--t:20s;--w:7s;width:3px;height:3px}
+.snow i:nth-child(2){--s:77.3vw 32.9vh 0px #fff,29.6vw 7.3vh 0px #fff,9.0vw 58.3vh 0px #fff,24.3vw 60.1vh 0px #fff,37.2vw 45.3vh 0px #fff,95.9vw 48.4vh 0px #fff,57.5vw 86.7vh 0px #fff,18.3vw 15.4vh 0px #fff,90.8vw 81.8vh 0px #fff,24.9vw 19.0vh 0px #fff,73.9vw 94.0vh 0px #fff,19.7vw 95.0vh 0px #fff,88.2vw 60.4vh 0px #fff,42.1vw 10.4vh 0px #fff,3.9vw 96.3vh 0px #fff,23.8vw 70.5vh 0px #fff,25.7vw 82.4vh 0px #fff,59.6vw 29.3vh 0px #fff,17.5vw 72.0vh 0px #fff,6.9vw 22.8vh 0px #fff,55.9vw 85.2vh 0px #fff,61.4vw 28.0vh 0px #fff,91.7vw 20.4vh 0px #fff,1.7vw 26.9vh 0px #fff,44.6vw 6.0vh 0px #fff,17.6vw 36.9vh 0px #fff,57.2vw 13.2vh 0px #fff,36.2vw 89.1vh 0px #fff,98.0vw 65.7vh 0px #fff,69.1vw 58.4vh 0px #fff;--t:13s;--w:5s;width:4px;height:4px}
+.snow i:nth-child(3){--s:14.0vw 3.5vh 1px #fff,1.8vw 91.0vh 1px #fff,70.1vw 96.3vh 1px #fff,2.1vw 63.6vh 1px #fff,48.2vw 73.0vh 1px #fff,31.9vw 99.9vh 1px #fff,7.5vw 54.6vh 1px #fff,73.7vw 90.0vh 1px #fff,73.7vw 70.4vh 1px #fff,79.3vw 91.5vh 1px #fff,35.2vw 68.5vh 1px #fff,90.1vw 87.1vh 1px #fff,41.7vw 79.1vh 1px #fff,86.3vw 57.3vh 1px #fff,62.5vw 38.2vh 1px #fff,58.3vw 60.9vh 1px #fff;--t:9s;--w:4s;width:6px;height:6px}
+
+@keyframes fall  { to { transform: translateY(100vh); } }
+@keyframes drift { from { translate: -14px 0; } to { translate: 14px 0; } }
+
+/* Snow pauses while any input is focused, and resumes on blur */
+.page:has(input:focus) .snow i {
+  animation-play-state: paused;
+}
+
+/* ---------- Festive panel ---------- */
+.panel {
+  position: relative;
+  z-index: 2;
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow: hidden;
+}
+
+.lights {
+  display: block;
+  width: 100%;
+  height: auto;
+  flex: none;
+}
+
+.wire {
+  fill: none;
+  stroke: #8FA2BF;
+  stroke-width: 2;
+}
+
+.bulb .cap   { fill: #6F7F99; }
+.bulb .glass {
+  fill: #1A2E52;
+  stroke: #3E5784;
+  stroke-width: 1.5;
+  transition: fill .45s ease, stroke .45s ease, filter .45s ease;
+}
+.bulb .shine { fill: #fff; opacity: .22; }
+
+g.bulb:nth-of-type(3n+1) { --c: #E0A526; --g: #F6C95A; }
+g.bulb:nth-of-type(3n+2) { --c: #9B1B4B; --g: #FF5F95; }
+g.bulb:nth-of-type(3n+3) { --c: #EAF4FF; --g: #BFE0FF; }
+
+/* String 1 lights when the phone number is valid; string 2 when the password is valid */
+.page:has(#phone:valid)    .s1 .bulb .glass,
+.page:has(#password:valid) .s2 .bulb .glass {
+  fill: var(--c);
+  stroke: var(--g);
+  filter: drop-shadow(0 0 7px var(--g)) drop-shadow(0 0 14px var(--g));
+  animation: glow 2.6s ease-in-out infinite alternate;
+}
+.page:has(#phone:valid)    .s1 .bulb .shine,
+.page:has(#password:valid) .s2 .bulb .shine { opacity: .55; }
+
+.page:has(#phone:valid)    .s1 g.bulb:nth-of-type(2n) .glass,
+.page:has(#password:valid) .s2 g.bulb:nth-of-type(2n) .glass { animation-delay: -1.3s; }
+
+@keyframes glow {
+  from { opacity: 1; }
+  to   { opacity: .8; }
+}
+
+.hero {
+  position: relative;
+  z-index: 2;
+  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 8px 24px 0;
+  text-align: center;
+}
+
+.greeting {
+  margin: 0;
+  display: grid;
+  grid-template-columns: auto auto;
+  justify-content: center;
+  align-items: center;
+  column-gap: 18px;
+  line-height: .95;
+}
+
+.merry {
+  grid-column: 1;
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(44px, 5.4vw, 84px);
+  color: #fff;
+  justify-self: end;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, .35);
+}
+
+.sleigh {
+  grid-column: 2;
+  width: clamp(110px, 12vw, 170px);
+  height: auto;
+  align-self: center;
+  filter: drop-shadow(0 0 10px rgba(224, 165, 38, .45));
+}
+
+.xmas {
+  grid-column: 1 / -1;
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 700;
+  font-size: clamp(60px, 8vw, 124px);
+  letter-spacing: -.01em;
+  color: var(--gold);
+  background: linear-gradient(180deg, #F6D77E 0%, #E0A526 52%, #B9801A 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  padding: 0 .12em .08em;
+  filter: drop-shadow(0 6px 18px rgba(224, 165, 38, .28));
+}
+
+.welcome {
+  margin: 0;
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  color: var(--frost);
+  font-family: var(--serif);
+}
+
+.welcome-line {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: clamp(17px, 1.6vw, 22px);
+}
+.welcome-line::before,
+.welcome-line::after {
+  content: "";
+  width: clamp(36px, 6vw, 84px);
+  height: 1px;
+  background: rgba(234, 244, 255, .7);
+}
+
+.welcome strong {
+  font-weight: 400;
+  font-size: clamp(22px, 2.2vw, 30px);
+  color: #fff;
+}
+
+.scene {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: auto;
+  flex: none;
+  margin-top: -70px;
+  pointer-events: none;
+}
+
+/* ---------- Login card ---------- */
+.card-wrap {
+  position: relative;
+  z-index: 2;
+  flex: 0 0 clamp(420px, 42vw, 620px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px clamp(20px, 3.4vw, 56px) 48px 0;
+}
+
+.card {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  padding: 52px 40px 124px;
+  border-radius: 30px;
+  background: var(--frost);
+  box-shadow:
+    0 30px 80px rgba(2, 8, 22, .55),
+    inset 0 0 0 1px rgba(255, 255, 255, .7);
+}
+
+.snowcap {
+  position: absolute;
+  top: -26px;
+  left: -10px;
+  width: 250px;
+  height: auto;
+  pointer-events: none;
+  filter: drop-shadow(0 4px 6px rgba(11, 29, 58, .25));
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.mark { width: 40px; height: auto; flex: none; }
+
+.brand-name {
+  display: grid;
+  line-height: 1;
+  font-family: var(--serif);
+  color: var(--midnight);
+  text-align: left;
+}
+.brand-name b    { font-size: 29px; font-weight: 700; }
+.brand-name span { font-size: 26px; font-weight: 400; margin-top: 2px; }
+
+h1 {
+  margin: 24px 0 6px;
+  text-align: center;
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: clamp(34px, 3.2vw, 44px);
+  line-height: 1.1;
+  color: var(--midnight);
+}
+
+.lead {
+  margin: 0 0 30px;
+  text-align: center;
+  font-size: 17px;
+  color: var(--ink-soft);
+}
+
+/* ---------- Form ---------- */
+.field { margin-bottom: 20px; }
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--midnight);
+}
+
+.box {
+  display: flex;
+  align-items: stretch;
+  height: 58px;
+  overflow: hidden;
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  background: var(--field);
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.prefix {
+  display: grid;
+  place-items: center;
+  padding: 0 18px;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--midnight);
+  background: #E1EDFB;
+  border-right: 1.5px solid #C9D8EC;
+}
+
+.box input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  padding: 0 16px;
+  background: transparent;
+  font: inherit;
+  font-size: 18px;
+  color: var(--midnight);
+}
+
+.box input::placeholder { color: #7B8CA8; opacity: 1; }
+
+.box:focus-within {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 4px rgba(224, 165, 38, .3);
+}
+
+/* valid once typed */
+.box:has(input:not(:placeholder-shown):valid) {
+  border-color: var(--gold);
+}
+
+/* invalid after typing starts (hidden before the candidate types) */
+.box:has(input:not(:placeholder-shown):invalid) {
+  border-color: var(--error);
+  box-shadow: 0 0 0 4px rgba(200, 16, 46, .14);
+}
+
+.error {
+  display: none;
+  margin: 8px 2px 0;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--error);
+}
+
+.field:has(#phone:not(:placeholder-shown):invalid) .error {
+  display: block;
+}
+
+.hint {
+  margin: 8px 2px 0;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+
+.field:has(#password:not(:placeholder-shown):invalid) .hint {
+  color: var(--berry);
+  font-weight: 600;
+}
+
+.forgot {
+  display: block;
+  width: fit-content;
+  margin: 0 0 26px auto;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--berry);
+  text-decoration: none;
+}
+.forgot:hover { text-decoration: underline; text-underline-offset: 3px; }
+.forgot:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 4px; }
+
+.btn {
+  width: 100%;
+  height: 58px;
+  border: 0;
+  border-radius: 14px;
+  font: inherit;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: .01em;
+  color: #fff;
+  cursor: pointer;
+  background: linear-gradient(180deg, #B3225A, var(--berry));
+  box-shadow: 0 12px 26px rgba(155, 27, 75, .38), inset 0 1px 0 rgba(255, 255, 255, .25);
+  transition: transform .15s ease, box-shadow .2s ease, background .3s ease;
+}
+.btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 30px rgba(155, 27, 75, .45), 0 0 0 3px rgba(224, 165, 38, .55);
+}
+.btn:active { transform: translateY(1px); }
+.btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+/* Disabled look until BOTH fields are valid; clicks are ignored, and the browser's
+   built-in validation also blocks Enter-key submission of invalid details */
+.login:has(:invalid) .submit { cursor: not-allowed; }
+.login:has(:invalid) .btn {
+  pointer-events: none;
+  background: #A7A8C2;
+  color: #EEF1FA;
+  box-shadow: none;
+  transform: none;
+}
+
+/* ---------- Card footer scenery ---------- */
+.card-foot {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 110px;
+  overflow: hidden;
+  border-radius: 0 0 30px 30px;
+  pointer-events: none;
+}
+.card-foot svg { display: block; width: 100%; height: 100%; }
+
+/* ---------- Mobile: panel becomes a header above the form ---------- */
+@media (max-width: 860px) {
+  .page { flex-direction: column; }
+
+  .panel {
+    flex: none;
+    min-height: 0;
+  }
+
+  .hero {
+    flex: none;
+    gap: 8px;
+    padding: 4px 16px 0;
+  }
+  .greeting { column-gap: 10px; }
+  .merry { font-size: 42px; }
+  .xmas  { font-size: 60px; }
+  .sleigh { width: 104px; }
+  .welcome-line { font-size: 16px; }
+  .welcome strong { font-size: 22px; }
+
+  .scene {
+    height: 150px;
+    margin-top: -18px;
+  }
+
+  .card-wrap {
+    flex: none;
+    padding: 0 14px 40px;
+    margin-top: -14px;
+  }
+  .card { padding: 48px 22px 112px; }
+  h1 { font-size: 32px; margin-top: 20px; }
+  .lead { font-size: 16px; margin-bottom: 24px; }
+  .box { height: 54px; }
+  .btn { height: 54px; }
+}
+
+@media (max-width: 380px) {
+  .card { padding-left: 18px; padding-right: 18px; }
+  .brand-name b { font-size: 26px; }
+  .brand-name span { font-size: 23px; }
+}
+
+/* ---------- Respect reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .snow i,
+  .bulb .glass { animation: none !important; }
+}

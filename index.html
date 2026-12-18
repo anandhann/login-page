@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Portal · Brocamp Campus</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="page">
+
+  <!-- Falling snow: pure CSS animation, pauses while an input is focused -->
+  <div class="snow" aria-hidden="true"><i></i><i></i><i></i></div>
+
+  <!-- ============ Festive panel (left on desktop, header on mobile) ============ -->
+  <section class="panel">
+
+    <svg class="lights" viewBox="0 0 800 150" preserveAspectRatio="xMidYMin meet" aria-hidden="true" focusable="false">
+<g class="string s1">
+<path class="wire" d="M-10 6 Q400 100 810 6"/>
+<g class="bulb" transform="translate(35.6 15.9)"><rect class="cap" x="-4.5" y="-2" width="9" height="10" rx="2"/><path class="glass" d="M0 6 C-14 9 -14 28 0 32 C14 28 14 9 0 6Z"/><ellipse class="shine" cx="-5" cy="16" rx="2.2" ry="4.5"/></g>
+<g class="bulb" transform="translate(126.7 32.1)"><rect class="cap" x="-4.5" y="-2" width="9" height="10" rx="2"/><path class="glass" d="M0 6 C-14 9 -14 28 0 32 C14 28 14 9 0 6Z"/><ellipse class="shine" cx="-5" cy="16" rx="2.2" ry="4.5"/></g>
+<g class="bulb" transform="translate(217.8 43.7)"><rect class="cap" x="-4.5" y="-2" width="9" height="10" rx="2"/><path class="glass" d="M0 6 C-14 9 -14 28 0 32 C14 28 14 9 0 6Z"/><ellipse class="shine" cx="-5" cy="16" rx="2.2" ry="4.5"/></g>
+<g class="bulb" transform="translate(308.9 50.7)"><rect class="cap" x="-4.5" y="-2" width="9" height="10" rx="2"/><path class="glass" d="M0 6 C-14 9 -14 28 0 32 C14 28 14 9 0 6Z"/><ellipse class="shine" cx="-5" cy="16" rx="2.2" ry="4.5"/></g>
+<g class="bulb" transform="translate(400.0 53.0)"><rect class="cap" x="-4.5" y="-2" width="9" height="10" rx="2"/><path class="glass" d="M0 6 C-14 9 -14 28 0 32 C14 28 14 9 0 6Z"/><ellipse class="shine" cx="-5" cy="16" rx="2.2" ry="4.5"/></g>
+<g class="bulb" transform="translate(491.1 50.7)"><rect class="cap" x="-4.5" y="-2" width="9" height="10" rx="2"/><path class="glass" d="M0 6 C-14 9 -14 28 0 32 C14 28 14 9 0 6Z"/><ellipse class="shine" cx="-5" cy="16" rx="2.2" ry="4.5"/></g>
+<g class="bulb" transform="translate(582.2 43.7)"><rect class="cap" x="-4.5" y="-2" width="9" height="10" rx="2"/><path class="glass" d="M0 6 C-14 9 -14 28 0 32 C14 28 14 9 0 6Z"/><ellipse class="shine" cx="-5" cy="16" rx="2.2" ry="4.5"/></g>
+<g class="bulb" transform="translate(673.3 32.1)"><rect class="cap" x="-4.5" y="-2" width="9" height="10" rx="2"/><path class="glass" d="M0 6 C-14 9 -14 28 0 32 C14 28 14 9 0 6Z"/><ellipse class="shine" cx="-5" cy="16" rx="2.2" ry="4.5"/></g>
+<g class="bulb" transform="translate(764.4 15.9)"><rect class="cap" x="-4.5" y="-2" width="9" height="10" rx="2"/><path class="glass" d="M0 6 C-14 9 -14 28 0 32 C14 28 14 9 0 6Z"/><ellipse class="shine" cx="-5" cy="16" rx="2.2" ry="4.5"/></g>
+</g>
+<g class="string s2">
+<path class="wire" d="M-10 56 Q400 170 810 56"/>
+<g class="bulb" transform="translate(81.1 78.5)"><rect class="cap" x="-4.5" y="-2" width="9" height="10" rx="2"/><path class="glass" d="M0 6 C-14 9 -14 28 0 32 C14 28 14 9 0 6Z"/><ellipse class="shine" cx="-5" cy="16" rx="2.2" ry="4.5"/></g>
+<g class="bulb" transform="translate(172.2 95.4)"><rect class="cap" x="-4.5" y="-2" width="9" height="10" rx="2"/><path class="glass" d="M0 6 C-14 9 -14 28 0 32 C14 28 14 9 0 6Z"/><ellipse class="shine" cx="-5" cy="16" rx="2.2" ry="4.5"/></g>
+<g class="bulb" transform="translate(263.3 106.7)"><rect class="cap" x="-4.5" y="-2" width="9" height="10" rx="2"/><path class="glass" d="M0 6 C-14 9 -14 28 0 32 C14 28 14 9 0 6Z"/><ellipse class="shine" cx="-5" cy="16" rx="2.2" ry="4.5"/></g>
+<g class="bulb" transform="translate(354.4 112.3)"><rect class="cap" x="-4.5" y="-2" width="9" height="10" rx="2"/><path class="glass" d="M0 6 C-14 9 -14 28 0 32 C14 28 14 9 0 6Z"/><ellipse class="shine" cx="-5" cy="16" rx="2.2" ry="4.5"/></g>
+<g class="bulb" transform="translate(445.6 112.3)"><rect class="cap" x="-4.5" y="-2" width="9" height="10" rx="2"/><path class="glass" d="M0 6 C-14 9 -14 28 0 32 C14 28 14 9 0 6Z"/><ellipse class="shine" cx="-5" cy="16" rx="2.2" ry="4.5"/></g>
+<g class="bulb" transform="translate(536.7 106.7)"><rect class="cap" x="-4.5" y="-2" width="9" height="10" rx="2"/><path class="glass" d="M0 6 C-14 9 -14 28 0 32 C14 28 14 9 0 6Z"/><ellipse class="shine" cx="-5" cy="16" rx="2.2" ry="4.5"/></g>
+<g class="bulb" transform="translate(627.8 95.4)"><rect class="cap" x="-4.5" y="-2" width="9" height="10" rx="2"/><path class="glass" d="M0 6 C-14 9 -14 28 0 32 C14 28 14 9 0 6Z"/><ellipse class="shine" cx="-5" cy="16" rx="2.2" ry="4.5"/></g>
+<g class="bulb" transform="translate(718.9 78.5)"><rect class="cap" x="-4.5" y="-2" width="9" height="10" rx="2"/><path class="glass" d="M0 6 C-14 9 -14 28 0 32 C14 28 14 9 0 6Z"/><ellipse class="shine" cx="-5" cy="16" rx="2.2" ry="4.5"/></g>
+<g class="bulb" transform="translate(810.0 56.0)"><rect class="cap" x="-4.5" y="-2" width="9" height="10" rx="2"/><path class="glass" d="M0 6 C-14 9 -14 28 0 32 C14 28 14 9 0 6Z"/><ellipse class="shine" cx="-5" cy="16" rx="2.2" ry="4.5"/></g>
+</g>
+    </svg>
+
+    <div class="hero">
+      <p class="greeting">
+        <span class="merry">Merry</span>
+        <svg class="sleigh" viewBox="0 0 230 70" aria-hidden="true" focusable="false">
+          <defs>
+            <g id="deer" fill="#E0A526" stroke="#E0A526">
+              <ellipse cx="20" cy="24" rx="14" ry="6.5" stroke="none"/>
+              <path d="M28 20 L36 8 L41 11 L34 24Z" stroke="none"/>
+              <ellipse cx="41" cy="9" rx="5.5" ry="3.8" transform="rotate(25 41 9)" stroke="none"/>
+              <circle cx="6" cy="22" r="3" stroke="none"/>
+              <path d="M39 6 L36 -3 M37.5 2 L42 -2 M36 -3 L33 -6" fill="none" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M9 28 L1 40 M13 29 L7 42 M27 29 L36 37 M31 27 L42 32" fill="none" stroke-width="2.6" stroke-linecap="round"/>
+            </g>
+          </defs>
+          <g fill="#E0A526" stroke="#E0A526">
+            <path d="M6 34 C6 46 14 50 26 50 H58 C66 50 70 44 72 36 L62 36 C60 40 56 42 52 42 H24 C18 42 16 38 16 34Z" stroke="none"/>
+            <path d="M2 57 C14 61 50 61 66 55 C72 52 74 46 70 43" fill="none" stroke-width="3" stroke-linecap="round"/>
+            <path d="M22 50 V57 M52 50 V57" fill="none" stroke-width="2"/>
+            <circle cx="18" cy="30" r="8" stroke="none"/>
+            <ellipse cx="38" cy="36" rx="10" ry="9" stroke="none"/>
+            <circle cx="38" cy="25" r="6.5" stroke="none"/>
+            <path d="M31 22 L38 8 L45 22Z" stroke="none"/>
+            <path d="M70 36 Q92 30 114 28 Q152 24 198 26" fill="none" stroke-width="1" opacity=".8"/>
+          </g>
+          <use href="#deer" transform="translate(84 10) scale(.9)"/>
+          <use href="#deer" transform="translate(128 6) scale(.9)"/>
+          <use href="#deer" transform="translate(172 10) scale(.9)"/>
+        </svg>
+        <span class="xmas">Christmas</span>
+      </p>
+      <p class="welcome">
+        <span class="welcome-line">Welcome to</span>
+        <strong>Brocamp Campus</strong>
+      </p>
+    </div>
+
+    <svg class="scene" viewBox="0 0 800 440" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+      <defs>
+        <radialGradient id="moonGlow">
+          <stop offset="0" stop-color="#EAF4FF" stop-opacity=".42"/>
+          <stop offset="1" stop-color="#EAF4FF" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="snowBall" cx=".35" cy=".3" r=".8">
+          <stop offset="0" stop-color="#FFFFFF"/>
+          <stop offset=".7" stop-color="#EAF4FF"/>
+          <stop offset="1" stop-color="#BFD4F0"/>
+        </radialGradient>
+        <linearGradient id="hillGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#DCEAFB"/>
+          <stop offset="1" stop-color="#9DBBE3"/>
+        </linearGradient>
+        <linearGradient id="groundGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#EAF4FF"/>
+          <stop offset="1" stop-color="#BCD3F0"/>
+        </linearGradient>
+        <radialGradient id="windowGlow">
+          <stop offset="0" stop-color="#E0A526" stop-opacity=".55"/>
+          <stop offset="1" stop-color="#E0A526" stop-opacity="0"/>
+        </radialGradient>
+        <g id="pine">
+          <rect x="-5" y="-10" width="10" height="14" fill="#2A1A14"/>
+          <polygon points="0,-50 40,0 -40,0" fill="currentColor"/>
+          <polygon points="0,-80 30,-30 -30,-30" fill="currentColor"/>
+          <polygon points="0,-100 22,-62 -22,-62" fill="currentColor"/>
+          <polygon points="0,-50 16,-30 8,-33 0,-28 -8,-33 -16,-30" fill="#EAF4FF" opacity=".92"/>
+          <polygon points="0,-80 12,-60 6,-63 0,-58 -6,-63 -12,-60" fill="#EAF4FF" opacity=".92"/>
+          <polygon points="0,-100 9,-85 4,-88 0,-84 -4,-88 -9,-85" fill="#EAF4FF" opacity=".92"/>
+        </g>
+      </defs>
+
+      <!-- moon -->
+      <circle cx="640" cy="112" r="112" fill="url(#moonGlow)"/>
+      <circle cx="640" cy="112" r="52" fill="#F7F3E3"/>
+      <circle cx="622" cy="98" r="10" fill="#E6E0C8" opacity=".75"/>
+      <circle cx="656" cy="128" r="14" fill="#E6E0C8" opacity=".6"/>
+      <circle cx="650" cy="88" r="6" fill="#E6E0C8" opacity=".7"/>
+
+      <!-- far hill + trees -->
+      <path d="M0 300 C120 250 240 270 360 290 C480 250 600 240 800 290 V440 H0Z" fill="#14305F"/>
+      <use href="#pine" transform="translate(418 306) scale(.7)" style="color:#0E2650"/>
+      <use href="#pine" transform="translate(458 300) scale(1)" style="color:#0E2650"/>
+      <use href="#pine" transform="translate(770 296) scale(1.15)" style="color:#0E2650"/>
+      <use href="#pine" transform="translate(738 306) scale(.75)" style="color:#0E2650"/>
+      <use href="#pine" transform="translate(40 318) scale(.8)" style="color:#0E2650"/>
+
+      <!-- snowy hill under the cabin -->
+      <path d="M380 340 C470 300 600 292 700 302 C760 308 800 304 800 304 V440 H380Z" fill="url(#hillGrad)"/>
+
+      <!-- cabin -->
+      <g transform="translate(572 252)">
+        <ellipse cx="66" cy="84" rx="130" ry="46" fill="url(#windowGlow)"/>
+        <rect x="100" y="6" width="16" height="30" fill="#6B3A24"/>
+        <rect x="96" y="2" width="24" height="8" rx="3" fill="#EAF4FF"/>
+        <rect x="0" y="44" width="132" height="70" fill="#5B3422"/>
+        <path d="M0 62 H132 M0 80 H132 M0 98 H132" stroke="#4A2A1B" stroke-width="2"/>
+        <polygon points="-6,48 66,8 138,48" fill="#3D2417" stroke="#EAF4FF" stroke-width="9" stroke-linejoin="round"/>
+        <g class="win">
+          <rect x="16" y="64" width="28" height="28" fill="#E0A526"/>
+          <rect x="88" y="64" width="28" height="28" fill="#E0A526"/>
+          <path d="M30 64 V92 M16 78 H44 M102 64 V92 M88 78 H116" stroke="#5B3422" stroke-width="2.5"/>
+        </g>
+        <rect x="55" y="72" width="22" height="42" rx="2" fill="#2A1810"/>
+        <circle cx="72" cy="94" r="1.8" fill="#E0A526"/>
+        <ellipse cx="66" cy="116" rx="86" ry="9" fill="#EAF4FF"/>
+      </g>
+
+      <!-- front snow -->
+      <path d="M0 372 C150 350 300 368 460 372 C600 376 700 352 800 362 V440 H0Z" fill="url(#groundGrad)"/>
+      <path d="M0 412 C200 392 420 424 800 398 V440 H0Z" fill="#F4F9FF"/>
+
+      <!-- snowman -->
+      <g>
+        <ellipse cx="156" cy="414" rx="86" ry="10" fill="#9DBBE3" opacity=".5"/>
+        <circle cx="150" cy="352" r="62" fill="url(#snowBall)"/>
+        <circle cx="150" cy="272" r="46" fill="url(#snowBall)"/>
+        <circle cx="150" cy="206" r="36" fill="url(#snowBall)"/>
+        <!-- arms -->
+        <path d="M106 272 C84 266 72 250 60 232 M76 252 L58 256 M68 241 L80 226" fill="none" stroke="#6B3A24" stroke-width="5" stroke-linecap="round"/>
+        <path d="M194 272 C214 266 226 250 238 232 M224 250 L242 254 M232 239 L220 226" fill="none" stroke="#6B3A24" stroke-width="5" stroke-linecap="round"/>
+        <!-- buttons -->
+        <circle cx="150" cy="276" r="5" fill="#0B1D3A"/>
+        <circle cx="150" cy="300" r="5" fill="#0B1D3A"/>
+        <circle cx="150" cy="352" r="5" fill="#0B1D3A"/>
+        <!-- face -->
+        <circle cx="138" cy="206" r="4" fill="#0B1D3A"/>
+        <circle cx="162" cy="206" r="4" fill="#0B1D3A"/>
+        <circle cx="127" cy="217" r="6" fill="#F4A3BC" opacity=".5"/>
+        <polygon points="150,213 190,219 150,225" fill="#E8832A"/>
+        <g fill="#0B1D3A">
+          <circle cx="132" cy="227" r="2.2"/><circle cx="138" cy="232" r="2.2"/><circle cx="146" cy="235" r="2.2"/>
+          <circle cx="155" cy="234" r="2.2"/><circle cx="163" cy="230" r="2.2"/>
+        </g>
+        <!-- scarf -->
+        <path d="M108 236 C130 254 172 254 194 234 L198 250 C172 270 128 270 104 252Z" fill="#9B1B4B"/>
+        <path d="M168 254 L188 252 L192 312 L170 314Z" fill="#9B1B4B"/>
+        <rect x="170" y="284" width="22" height="6" fill="#E0A526"/>
+        <path d="M172 314 V322 M178 314 V322 M184 314 V322 M190 312 V320" stroke="#9B1B4B" stroke-width="3" stroke-linecap="round"/>
+        <!-- Santa hat -->
+        <path d="M122 190 C118 160 132 138 156 134 C176 130 188 146 194 190Z" fill="#9B1B4B"/>
+        <path d="M128 158 C112 148 100 158 98 176" fill="none" stroke="#9B1B4B" stroke-width="16" stroke-linecap="round"/>
+        <circle cx="97" cy="182" r="10" fill="#fff"/>
+        <rect x="116" y="182" width="82" height="21" rx="10.5" fill="#fff"/>
+      </g>
+
+      <!-- gifts -->
+      <g>
+        <rect x="14" y="356" width="96" height="62" rx="4" fill="#9B1B4B"/>
+        <rect x="14" y="356" width="96" height="10" rx="3" fill="#B8316A"/>
+        <rect x="55" y="356" width="14" height="62" fill="#E0A526"/>
+        <rect x="14" y="380" width="96" height="12" fill="#E0A526"/>
+        <ellipse cx="48" cy="348" rx="15" ry="9" fill="#E0A526" transform="rotate(-20 48 348)"/>
+        <ellipse cx="76" cy="348" rx="15" ry="9" fill="#C98F1A" transform="rotate(20 76 348)"/>
+        <circle cx="62" cy="352" r="6" fill="#E0A526"/>
+        <rect x="244" y="396" width="46" height="36" rx="3" fill="#9B1B4B"/>
+        <rect x="262" y="396" width="10" height="36" fill="#E0A526"/>
+        <rect x="244" y="410" width="46" height="8" fill="#E0A526"/>
+        <ellipse cx="260" cy="392" rx="10" ry="6" fill="#E0A526" transform="rotate(-20 260 392)"/>
+        <ellipse cx="276" cy="392" rx="10" ry="6" fill="#C98F1A" transform="rotate(20 276 392)"/>
+      </g>
+
+      <!-- sign -->
+      <g transform="translate(392 336) rotate(-7)">
+        <rect x="-12" y="20" width="24" height="96" fill="#5A3420"/>
+        <rect x="-92" y="-52" width="184" height="86" rx="7" fill="#6B3E26"/>
+        <path d="M-92 -24 H92 M-92 4 H92" stroke="#4A2A1B" stroke-width="2.5"/>
+        <path d="M-98 -48 C-92 -76 -50 -68 -20 -70 C10 -76 60 -72 98 -50 C82 -44 62 -50 42 -43 C26 -38 14 -48 0 -41 C-20 -35 -40 -48 -60 -41 C-76 -37 -88 -43 -98 -48Z" fill="#fff"/>
+        <text x="0" y="-8" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="27" fill="#F7ECD2">Brocamp</text>
+        <text x="0" y="24" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="27" fill="#F7ECD2">Campus</text>
+      </g>
+    </svg>
+  </section>
+
+  <!-- ============ Login card ============ -->
+  <section class="card-wrap">
+    <div class="card">
+
+      <svg class="snowcap" viewBox="0 0 250 72" aria-hidden="true" focusable="false">
+        <path d="M4 62 C-2 30 22 8 62 8 C112 4 176 -2 246 14 C206 24 154 26 122 32 C102 36 98 48 92 58 C88 68 76 68 72 56 C68 44 58 40 46 46 C38 52 38 68 30 68 C18 68 10 68 4 62Z" fill="#FFFFFF"/>
+        <path d="M30 20 C60 10 120 8 190 14" fill="none" stroke="#DCE9FA" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+
+      <div class="brand">
+        <svg class="mark" viewBox="0 0 44 62" aria-hidden="true" focusable="false">
+          <path fill="#9B1B4B" fill-rule="evenodd" d="M0 0 H22 C34 0 40 8 40 17 C40 23 36 27 32 29 C38 31 44 36 44 44 C44 54 36 62 22 62 H0Z M12 12 H22 a5 5 0 0 1 0 10 H12Z M12 36 H24 a6.5 6.5 0 0 1 0 13 H12Z"/>
+        </svg>
+        <span class="brand-name"><b>Brocamp</b><span>Campus</span></span>
+      </div>
+
+      <h1>Student Portal</h1>
+      <p class="lead">Log in to your Brocamp Campus account</p>
+
+      <form class="login" action="#" method="post" autocomplete="on">
+
+        <div class="field">
+          <label for="phone">Phone Number</label>
+          <div class="box">
+            <span class="prefix" aria-hidden="true">+91</span>
+            <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national"
+                   pattern="[0-9]{10}" required placeholder="9876543210"
+                   aria-describedby="phone-error" title="Enter exactly 10 digits">
+          </div>
+          <p class="error" id="phone-error" aria-live="polite">Santa can’t find that number</p>
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="box">
+            <input id="password" name="password" type="password" autocomplete="current-password"
+                   minlength="8" required placeholder="At least 8 characters"
+                   aria-describedby="password-hint">
+          </div>
+          <p class="hint" id="password-hint">Use at least 8 characters</p>
+        </div>
+
+        <a class="forgot" href="#forgot">Forgot password?</a>
+
+        <div class="submit">
+          <button class="btn" type="submit">Login</button>
+        </div>
+      </form>
+
+      <div class="card-foot" aria-hidden="true">
+        <svg viewBox="0 0 500 110" preserveAspectRatio="xMidYMax meet" focusable="false">
+          <defs>
+            <g id="cardPine">
+              <rect x="-4" y="-6" width="8" height="12" fill="#6E86AD"/>
+              <polygon points="0,-40 30,0 -30,0" fill="#8FA7CC"/>
+              <polygon points="0,-64 22,-26 -22,-26" fill="#8FA7CC"/>
+              <polygon points="0,-84 15,-56 -15,-56" fill="#8FA7CC"/>
+              <polygon points="0,-84 6,-72 -6,-72" fill="#EAF4FF"/>
+            </g>
+          </defs>
+          <use href="#cardPine" transform="translate(44 74) scale(1.15)"/>
+          <use href="#cardPine" transform="translate(82 86) scale(.8)"/>
+          <use href="#cardPine" transform="translate(462 70) scale(1.25)"/>
+          <use href="#cardPine" transform="translate(424 88) scale(.7)"/>
+          <path d="M0 88 C80 76 170 96 250 90 C330 84 410 72 500 86 V110 H0Z" fill="#FFFFFF"/>
+          <path d="M0 100 C120 92 260 106 500 96 V110 H0Z" fill="#DCE9FA"/>
+        </svg>
+      </div>
+
+    </div>
+  </section>
+
+</div>
+
+</body>
+</html>
